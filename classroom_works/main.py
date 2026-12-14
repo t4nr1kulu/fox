@@ -1,0 +1,16 @@
+from product import Product 
+
+notebook = Product("P_101","Notebook",75.0,12)
+pen = Product("P-102","Pen",12.5,40)
+
+print(notebook)
+print(pen)
+
+if notebook.sell(5):
+    print("sold 5 notebook")
+
+if not pen.sell(100):
+    print("cannot sell 100 pens: not enough stock.")
+    
+pen.restock(20)
+print(pen)
