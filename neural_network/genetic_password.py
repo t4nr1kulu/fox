@@ -8,7 +8,7 @@ import random
 
 # --- Ayarlar (Parametreler) ---
 # Hedef şifre, karakter havuzu ve her nesildeki birey sayısı
-target="QUEENS OF THE STONEAGE"
+target="SIKIS"
 chars="ABCDEFGHIJKLMNOPRSQTUVWXYZ "
 population_size=1000
 
